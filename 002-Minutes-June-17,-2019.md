@@ -28,7 +28,7 @@
         - [Nishant] The JSON spec outlines what actions are possible, but not which are preferred. The [Personal Utility Model](https://conversational-interfaces.github.io/pum/) is one way to specify preferences, so that ML techniques may adjust weights from training data. 
     - [Yanick] How is scalability addressed?
         - [Nishant] The [use](https://www.w3.org/2019/04/dmpl/#use) and [run](https://www.w3.org/2019/04/dmpl/#run) statements in DMPL allow splitting a complex dialogue experience into multiple components. Each component may be worked on independently. An inter-bot communication protocol (managing a federation of bots/skills) is in scope for a future spec. 
-- [Tim] Scripting animations has some guidelines (blind users for example). Animations need textual alternatives ("audio description", like CC). Need to think about this textualization for Act messages
+- [John, Tim] Scripting animations has some guidelines (blind users for example). Animations need textual alternatives ("audio description", like CC). Need to think about this textualization for Act messages
   - all outputs are available on-demand
   - is the animation important or not? priority flag? so that runtime will know whether it should be described.
   - CC always in audio and text for all intents
