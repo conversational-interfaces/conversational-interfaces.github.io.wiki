@@ -13,6 +13,7 @@ Meeting minutes are posted here. To know about the next meeting, get on the emai
 ## Published work
 
 1. Dialogue Manager Programming Language (DMPL) [[Final Report](https://www.w3.org/2019/04/dmpl/)]
+2. DM Script (DMS) [[Draft](https://conversational-interfaces.github.io/dms/)]
 
 ## In progress
 
