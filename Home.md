@@ -13,24 +13,24 @@ Meeting minutes are posted here. To know about the next meeting, get on the emai
 ## Published work
 
 1. Dialogue Manager Programming Language (DMPL) [[Final Report](https://www.w3.org/2019/04/dmpl/)]
-2. DM Script (DMS) [[Draft](https://conversational-interfaces.github.io/dms/)]
+2. DM Script (DMS) [[Final Report](https://www.w3.org/2019/11/dms)]
 
 ## In progress
 
 1. Personal Utility Model [[GitHub](https://github.com/conversational-interfaces/pum)]
+2. Behavior constraint definition language
 
 ## To do
 
 Want to help? Here are some ideas:
 
 1. API for bot UI ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/4#issue-423640611))
-2. Behavior constraint definition language
-3. Procedural animation syntax and semantics
-4. Version control mechanism for dialogue
-5. Visualization techniques of dialogue flow
-6. Recommendations/guidance for UI in text-based situations ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/2))
-7. UI guidelines of multi-modal conversational interfaces
-8. Benchmarking conversations for systems development ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/4#issue-423640611))
-9. Inter-bot communication protocol (managing a federation of bots/skills) ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/4#issue-423640611))
+2. Procedural animation syntax and semantics
+3. Version control mechanism for dialogue
+4. Visualization techniques of dialogue flow
+5. Recommendations/guidance for UI in text-based situations ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/2))
+6. UI guidelines of multi-modal conversational interfaces
+7. Benchmarking conversations for systems development ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/4#issue-423640611))
+8. Inter-bot communication protocol (managing a federation of bots/skills) ([see GitHub Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues/4#issue-423640611))
 
 Feel free to start a new [Issue](https://github.com/conversational-interfaces/conversational-interfaces.github.io/issues) on any topic.
